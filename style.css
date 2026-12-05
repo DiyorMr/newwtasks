@@ -32,3 +32,7 @@ button {
   cursor: pointer;
   border: none;
 }
+.hero{
+    text-align: center;
+    color: white;
+}
